@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+requests
+plotly
+statsmodels
+pmdarima
+prophet
+xgboost
+scikit-learn
